@@ -1,0 +1,21 @@
+{
+  "validTerms": [
+    "handmade ring",
+    "vintage lamp",
+    "custom mug",
+    "wooden bookmark",
+    "silk scarf",
+    "ceramic bowl",
+    "leather wallet",
+    "knitted hat",
+    "gold necklace",
+    "macrame wall hanging"
+  ],
+  "noResultTerm": "xyzabc123noproductexists999",
+  "specialCharsTerm": "!@#$%",
+  "veryLongTerm": "averylongsearchtermthatisdesignedtoproducenoexpectedresultswhatsoever",
+  "singleChar": "a",
+  "numericTerm": "123456",
+  "upperCaseTerm": "HANDMADE RING",
+  "lowerCaseTerm": "handmade ring"
+}

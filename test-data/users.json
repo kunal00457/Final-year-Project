@@ -1,0 +1,39 @@
+{
+  "validUser": {
+    "email": "kunal00457@gmail.com",
+    "password": "Kunal00172",
+    "firstName": "Kunal"
+  },
+  "invalidUsers": [
+    {
+      "email": "notanemail",
+      "password": "pass",
+      "scenario": "invalid email format"
+    },
+    {
+      "email": "kunal00457@gmail.com",
+      "password": "wrongpass",
+      "scenario": "wrong password"
+    },
+    {
+      "email": "",
+      "password": "",
+      "scenario": "empty credentials"
+    },
+    {
+      "email": "kunal00457@gmail.com",
+      "password": "",
+      "scenario": "empty password only"
+    },
+    {
+      "email": "",
+      "password": "somepassword",
+      "scenario": "empty email only"
+    }
+  ],
+  "newRegistration": {
+    "firstName": "AutoTest",
+    "email": "GENERATED_AT_RUNTIME",
+    "password": "Auto@Test123"
+  }
+}

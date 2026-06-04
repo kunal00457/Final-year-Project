@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"playwright": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"playwright@1.60.0"
+			],
+			"sandboxEnabled": false,
+			"env": {}
+		}
+	},
+	"inputs": []
+}

@@ -1,0 +1,33 @@
+{
+  "validSubmission": {
+    "name": "Test User",
+    "email": "testuser@example.com",
+    "message": "This is a test message sent by the automated testing framework for validation purposes."
+  },
+  "invalidSubmissions": [
+    {
+      "name": "Test User",
+      "email": "invalidemail",
+      "message": "Valid message here for testing purposes.",
+      "scenario": "invalid email format"
+    },
+    {
+      "name": "Test User",
+      "email": "test@example.com",
+      "message": "",
+      "scenario": "empty message"
+    },
+    {
+      "name": "Test User",
+      "email": "",
+      "message": "Valid message here for testing purposes.",
+      "scenario": "empty email"
+    },
+    {
+      "name": "",
+      "email": "test@example.com",
+      "message": "Valid message here for testing purposes.",
+      "scenario": "empty name"
+    }
+  ]
+}
